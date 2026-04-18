@@ -1,0 +1,218 @@
+.openspec-pr-preview {
+  margin: 16px auto;
+}
+
+.openspec-pr-preview__header {
+  align-items: flex-start;
+  display: flex;
+  gap: 12px;
+  justify-content: space-between;
+}
+
+.openspec-pr-preview__title {
+  font-size: 16px;
+  line-height: 1.25;
+  margin: 0;
+}
+
+.openspec-pr-preview__subtitle {
+  color: var(--fgColor-muted, #59636e);
+  margin: 4px 0 0;
+}
+
+.openspec-pr-preview__loading,
+.openspec-pr-preview__error {
+  color: var(--fgColor-muted, #59636e);
+  padding: 16px;
+}
+
+.openspec-pr-preview__body {
+  display: grid;
+  gap: 16px;
+  grid-template-columns: minmax(220px, 260px) minmax(0, 1fr);
+  padding: 16px;
+}
+
+.openspec-pr-preview__sidebar {
+  align-self: start;
+  display: grid;
+  gap: 16px;
+}
+
+.openspec-pr-preview__group {
+  display: grid;
+  gap: 8px;
+}
+
+.openspec-pr-preview__group-title {
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  margin: 0;
+  text-transform: uppercase;
+}
+
+.openspec-pr-preview__artifact-list {
+  display: grid;
+  gap: 8px;
+}
+
+.openspec-pr-preview__artifact-button {
+  align-items: center;
+  background: var(--button-default-bgColor-rest, #f6f8fa);
+  border: 1px solid var(--borderColor-default, #d0d7de);
+  border-radius: 6px;
+  color: var(--fgColor-default, #1f2328);
+  cursor: pointer;
+  display: flex;
+  font: inherit;
+  gap: 8px;
+  justify-content: space-between;
+  padding: 10px 12px;
+  text-align: left;
+}
+
+.openspec-pr-preview__artifact-button[data-selected="true"] {
+  background: var(--button-primary-bgColor-rest, #1f883d);
+  border-color: var(--button-primary-bgColor-rest, #1f883d);
+  color: var(--button-primary-fgColor-rest, #ffffff);
+}
+
+.openspec-pr-preview__artifact-status {
+  border: 1px solid currentColor;
+  border-radius: 999px;
+  font-size: 11px;
+  line-height: 1;
+  padding: 4px 6px;
+}
+
+.openspec-pr-preview__content {
+  display: grid;
+  gap: 12px;
+  min-width: 0;
+}
+
+.openspec-pr-preview__content-header {
+  align-items: center;
+  display: flex;
+  gap: 12px;
+  justify-content: space-between;
+}
+
+.openspec-pr-preview__content-meta {
+  display: grid;
+  gap: 2px;
+}
+
+.openspec-pr-preview__content-meta span {
+  color: var(--fgColor-muted, #59636e);
+  font-size: 12px;
+}
+
+.openspec-pr-preview__markdown {
+  background: var(--bgColor-default, #ffffff);
+  border: 1px solid var(--borderColor-default, #d0d7de);
+  border-radius: 6px;
+  max-height: 70vh;
+  overflow: auto;
+  padding: 24px;
+}
+
+.openspec-pr-preview__markdown,
+.openspec-pr-preview__markdown.markdown-body {
+  color: var(--fgColor-default, #1f2328);
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.openspec-pr-preview__markdown :where(h1, h2, h3, h4, h5, h6) {
+  border-bottom: 1px solid var(--borderColor-muted, #d8dee4);
+  margin-bottom: 16px;
+  margin-top: 24px;
+  padding-bottom: 0.3em;
+}
+
+.openspec-pr-preview__markdown :where(h1, h2) {
+  font-size: 1.5em;
+}
+
+.openspec-pr-preview__markdown :where(h3, h4) {
+  font-size: 1.2em;
+}
+
+.openspec-pr-preview__markdown p,
+.openspec-pr-preview__markdown ul,
+.openspec-pr-preview__markdown ol,
+.openspec-pr-preview__markdown pre,
+.openspec-pr-preview__markdown table,
+.openspec-pr-preview__markdown blockquote {
+  margin: 0 0 16px;
+}
+
+.openspec-pr-preview__markdown ul,
+.openspec-pr-preview__markdown ol {
+  padding-left: 2em;
+}
+
+.openspec-pr-preview__markdown code {
+  background: var(--bgColor-neutral-muted, rgba(175, 184, 193, 0.2));
+  border-radius: 6px;
+  font-family: ui-monospace, SFMono-Regular, SF Mono, Menlo, Consolas, Liberation Mono, monospace;
+  font-size: 85%;
+  padding: 0.2em 0.4em;
+}
+
+.openspec-pr-preview__markdown pre {
+  background: var(--bgColor-neutral-muted, #f6f8fa);
+  border-radius: 6px;
+  overflow: auto;
+  padding: 16px;
+}
+
+.openspec-pr-preview__markdown pre code {
+  background: transparent;
+  padding: 0;
+}
+
+.openspec-pr-preview__markdown blockquote {
+  border-left: 0.25em solid var(--borderColor-default, #d0d7de);
+  color: var(--fgColor-muted, #59636e);
+  margin-left: 0;
+  padding-left: 1em;
+}
+
+.openspec-pr-preview__markdown table {
+  border-collapse: collapse;
+  display: block;
+  max-width: 100%;
+  overflow: auto;
+}
+
+.openspec-pr-preview__markdown th,
+.openspec-pr-preview__markdown td {
+  border: 1px solid var(--borderColor-default, #d0d7de);
+  padding: 6px 13px;
+}
+
+.openspec-pr-preview__markdown th {
+  background: var(--bgColor-muted, #f6f8fa);
+  font-weight: 600;
+}
+
+.openspec-pr-preview__markdown hr {
+  background: var(--borderColor-muted, #d8dee4);
+  border: 0;
+  height: 0.25em;
+  margin: 24px 0;
+}
+
+@media (max-width: 960px) {
+  .openspec-pr-preview__body {
+    grid-template-columns: 1fr;
+  }
+
+  .openspec-pr-preview__content-header {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "manifest_version": 3,
+  "name": "Chrome Extension Scaffold",
+  "description": "Manifest V3 scaffold with GitHub pull request OpenSpec markdown previews.",
+  "version": "0.1.0",
+  "host_permissions": [
+    "https://github.com/*"
+  ],
+  "action": {
+    "default_title": "Open popup",
+    "default_popup": "popup/popup.html"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://github.com/*/*/pull/*"
+      ],
+      "js": [
+        "src/github-pr.js"
+      ],
+      "css": [
+        "src/github-pr.css"
+      ],
+      "run_at": "document_idle"
+    }
+  ],
+  "background": {
+    "service_worker": "src/background.js"
+  }
+}
